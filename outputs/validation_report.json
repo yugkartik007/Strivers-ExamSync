@@ -1,0 +1,13 @@
+{
+  "status": "VALID",
+  "constraint_violations_count": 0,
+  "violations": [],
+  "total_exams_scheduled": 161,
+  "total_registrations_seated": 3016,
+  "active_regular_room_sessions": 88,
+  "average_room_utilization_pct": 81.9,
+  "ta_min_duties": 9,
+  "ta_max_duties": 10,
+  "ta_workload_spread": 1,
+  "pwd_compliance_pct": 100.0
+}

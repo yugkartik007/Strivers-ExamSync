@@ -1,0 +1,9 @@
+# ExamSync core dependencies
+# Versions are intentionally unpinned because the exact versions used to
+# develop and test the application were not included in the project notes.
+
+streamlit
+pandas
+networkx
+ortools
+openpyxl
